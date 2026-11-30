@@ -1,0 +1,25 @@
+{
+  "slug": "annelisa-free-class",
+  "title": "Free Class with Annelisa MacBean",
+  "description": "Your free 60-minute class with Annelisa MacBean, PhD in psychology. Your Zoom link is in your confirmation email. You can come on your own, and your partner doesn't need to be there.",
+  "location": "Online on Zoom (your link is in your confirmation email)",
+  "start": "2026-12-06T16:00:00.000Z",
+  "end": "2026-12-06T17:00:00.000Z",
+  "timeZone": "America/Los_Angeles",
+  "wall": {
+    "timeZone": "America/Los_Angeles",
+    "date": "2026-12-06",
+    "endDate": "2026-12-06",
+    "start": "08:00",
+    "end": "09:00"
+  },
+  "button": {
+    "text": "Add to Calendar",
+    "color": "#055346",
+    "textColor": "#FFFFFF",
+    "style": "solid",
+    "size": "md"
+  },
+  "sequence": 0,
+  "updatedAt": "2026-11-30T16:34:29.025Z"
+}
