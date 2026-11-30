@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//calendar-buttons//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:annelisa-free-class@calendar-buttons
+SEQUENCE:0
+DTSTAMP:20261130T163429Z
+DTSTART:20261206T160000Z
+DTEND:20261206T170000Z
+SUMMARY:Free Class with Annelisa MacBean
+DESCRIPTION:Your free 60-minute class with Annelisa MacBean\, PhD in psycho
+ logy. Your Zoom link is in your confirmation email. You can come on your o
+ wn\, and your partner doesn't need to be there.
+LOCATION:Online on Zoom (your link is in your confirmation email)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
