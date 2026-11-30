@@ -14,12 +14,12 @@
     "end": "09:00"
   },
   "button": {
-    "text": "Add to Calendar",
+    "text": "YES, ADD IT TO MY CALENDAR",
     "color": "#055346",
     "textColor": "#FFFFFF",
     "style": "solid",
     "size": "md"
   },
-  "sequence": 0,
-  "updatedAt": "2026-11-30T16:34:29.025Z"
+  "sequence": 1,
+  "updatedAt": "2026-11-30T16:36:09.554Z"
 }
