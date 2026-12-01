@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//calendar-buttons//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rc-free-class@calendar-buttons
+SEQUENCE:0
+DTSTAMP:20261201T201457Z
+DTSTART:20261209T000000Z
+DTEND:20261209T012000Z
+SUMMARY:Free Class with RC Peck
+DESCRIPTION:A free live online class with RC Peck. Your Zoom link comes by 
+ email and text from Fearless Wealth.
+LOCATION:Online. Your Zoom link comes by email and text
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
