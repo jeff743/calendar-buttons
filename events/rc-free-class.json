@@ -1,0 +1,25 @@
+{
+  "slug": "rc-free-class",
+  "title": "Free Class with RC Peck",
+  "description": "A free live online class with RC Peck. Your Zoom link comes by email and text from Fearless Wealth.",
+  "location": "Online. Your Zoom link comes by email and text",
+  "start": "2026-12-09T00:00:00.000Z",
+  "end": "2026-12-09T01:20:00.000Z",
+  "timeZone": "America/Los_Angeles",
+  "wall": {
+    "timeZone": "America/Los_Angeles",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "start": "16:00",
+    "end": "17:20"
+  },
+  "button": {
+    "text": "Add to Calendar",
+    "color": "#002183",
+    "textColor": "#FFFFFF",
+    "style": "solid",
+    "size": "lg"
+  },
+  "sequence": 0,
+  "updatedAt": "2026-12-01T20:14:57.639Z"
+}
