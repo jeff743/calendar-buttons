@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:annelisa-free-class@calendar-buttons
-SEQUENCE:5
-DTSTAMP:20261224T175500Z
-DTSTART:20261231T000000Z
-DTEND:20261231T010000Z
+SEQUENCE:6
+DTSTAMP:20261230T222424Z
+DTSTART:20270108T000000Z
+DTEND:20270108T010000Z
 SUMMARY:Free Class with Annelisa MacBean
 DESCRIPTION:Your free 60-minute class with Annelisa MacBean\, PhD in psycho
  logy. Your Zoom link is in your confirmation email. You can come on your o
